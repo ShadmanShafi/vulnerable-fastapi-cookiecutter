@@ -19,7 +19,7 @@ dependencies = [
     "result>=0.17.0",
     "sentry-sdk>=2.18.0",
     "sqlalchemy>=2.0.36",
-    "strawberry-graphql>=0.248.1",
+    "strawberry-graphql==0.315.7",
     "uvicorn>=0.32.0",
     "uvloop>=0.19.0; sys_platform != \"win32\"",
 ]
